@@ -1,4 +1,7 @@
 def add_info(date, type, price):
+    """
+    this method for adding the information from user and add it to the file
+    """
     with open("PET.txt", "r") as file:
         lines = file.readlines()
     new_id = len(lines) + 1
@@ -34,7 +37,7 @@ def big_price():
             lst.append((key, val))
         sortlist = sorted(lst, reverse=True)
         for val, key in [sortlist[0]]:
-            print("The Big price for|", key + " |", "And =", val + "$")
+            print("The Big price for |", key + " |", "And =", val + "$")
 
 
 def search_by_type(type):
