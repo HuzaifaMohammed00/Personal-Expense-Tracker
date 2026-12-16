@@ -1,31 +1,36 @@
 # Personal Expense Tracker
 
-Develper : Huzaifa Mohammed
+A small Python command-line project for practicing file-based data storage and basic expense tracking. Expense records are stored locally in `PET.txt`.
 
+## What it demonstrates
 
-A command-line application built with Python that helps users track, manage, and analyze their personal expenses using simple file-based storage.
+- A menu-driven command-line interface
+- Reading and writing simple text records
+- Recording expenses with a date, category, and amount
+- Exploring summaries and category-based searches
 
-## Features
+This is a learning project and uses a plain-text file rather than a database.
 
-- **Add Expense** — Record a new expense with date, type, and price
-- **Display Expenses** — View all recorded expenses with clear formatting
-- **Total Price** — Calculate the total amount spent across all expenses
-- **Biggest Expense** — Identify which expense type has the highest total spending
-- **Search by Type** — Filter and view expenses by category
-- **Expense Breakdown by Type** — See total spending grouped by each expense type
-- **Delete Expense** — Remove a specific expense by its ID
+## Requirements
 
-## How It Works
+- Python 3
 
-The application stores all expense records in a text file (`PET.txt`), where each line represents one expense entry containing an ID, date, type, and price. Users interact with the program through a simple menu-driven interface in the terminal.
+No third-party packages are required.
 
-## Technologies Used
+## Run
 
-- Python
-- File handling (read/write operations)
+From the repository root:
 
-## How to Run
+```bash
+python main.py
+```
 
-1. Clone or download this repository
-2. Make sure Python is installed on your system
-3. Run the script:
+Follow the prompts in the terminal. The project includes `PET.txt` as its data file; keep a backup before experimenting with records.
+
+## Data and limitations
+
+`PET.txt` is local, unencrypted text. Do not store sensitive financial information in this learning example. The project is intended for practice, not as a reliable financial record system.
+
+## Author
+
+Huzaifa Mohammed
